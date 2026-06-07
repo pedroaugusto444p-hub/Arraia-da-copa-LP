@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Kit Professor Preparado 2026",
+  "description": "Página de vendas para o Kit Professor Preparado 2026 com atividades, planejadores e bônus incríveis para professoras e mães.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
